@@ -1,0 +1,15 @@
+{
+  "itemGroup.arcanevfx": "ArcaneVFX",
+  "item.arcanevfx.arcane_catalyst": "Pháp Trượng Arcane",
+  "tooltip.arcanevfx.catalyst.bound": "Kỹ năng đang gắn: %s",
+  "tooltip.arcanevfx.catalyst.usage": "Chuột phải để thi triển, Shift + Chuột phải để đổi kỹ năng",
+  "key.categories.arcanevfx": "ArcaneVFX",
+  "key.arcanevfx.cast_skill": "Thi triển kỹ năng",
+  "key.arcanevfx.cycle_skill": "Đổi kỹ năng",
+  "skill.arcanevfx.crimson_slash": "Nguyệt Trảm Đỏ",
+  "skill.arcanevfx.solar_beam": "Quang Tuyến Mặt Trời",
+  "skill.arcanevfx.void_nova": "Bùng Nổ Hư Không",
+  "message.arcanevfx.selected_skill": "Đã chọn kỹ năng: %s",
+  "message.arcanevfx.cooldown": "%s đang hồi chiêu (%ss)",
+  "message.arcanevfx.unknown_skill": "Không tìm thấy kỹ năng: %s"
+}

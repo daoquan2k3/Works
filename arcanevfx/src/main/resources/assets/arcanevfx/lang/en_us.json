@@ -1,0 +1,15 @@
+{
+  "itemGroup.arcanevfx": "ArcaneVFX",
+  "item.arcanevfx.arcane_catalyst": "Arcane Catalyst",
+  "tooltip.arcanevfx.catalyst.bound": "Bound Skill: %s",
+  "tooltip.arcanevfx.catalyst.usage": "Right-click to cast, Sneak + Right-click to cycle",
+  "key.categories.arcanevfx": "ArcaneVFX",
+  "key.arcanevfx.cast_skill": "Cast Active Skill",
+  "key.arcanevfx.cycle_skill": "Cycle Active Skill",
+  "skill.arcanevfx.crimson_slash": "Crimson Slash",
+  "skill.arcanevfx.solar_beam": "Solar Beam",
+  "skill.arcanevfx.void_nova": "Void Nova",
+  "message.arcanevfx.selected_skill": "Selected Skill: %s",
+  "message.arcanevfx.cooldown": "%s is on cooldown (%ss)",
+  "message.arcanevfx.unknown_skill": "Unknown skill: %s"
+}

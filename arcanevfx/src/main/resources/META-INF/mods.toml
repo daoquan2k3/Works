@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[0,)"
+license="MIT"
+
+[[mods]]
+modId="arcanevfx"
+version="0.1.0"
+displayName="ArcaneVFX"
+authors="Developer"
+description='''Custom VFX Engine and Skill Framework for Minecraft Forge 1.21.1.'''
+
+[[dependencies.arcanevfx]]
+    modId="forge"
+    mandatory=true
+    versionRange="[52,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.arcanevfx]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
